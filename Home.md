@@ -1,0 +1,1 @@
+viisikulmio on hyvä
